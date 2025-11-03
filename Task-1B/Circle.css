@@ -1,0 +1,7 @@
+.circle{
+    margin:200px auto;
+    width: 200px;
+    height: 200px;
+    background-color: green;
+    border-radius: 1000px;
+}

@@ -1,0 +1,8 @@
+.triangle{
+    margin:  auto;
+    width: 0px;
+    border-bottom: 250px solid rgb(255, 0, 0);
+    border-top: 100px solid transparent;
+    border-left: 100px solid transparent;
+    border-right: 100px solid transparent;
+}

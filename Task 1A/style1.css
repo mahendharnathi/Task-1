@@ -1,0 +1,170 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+.header{
+    background-color: rgb(192, 242, 225);
+    background-position: center;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+    
+}
+.navbar{
+    padding: 10px 0px 0px 20px;
+
+}
+.navbar h1{
+    text-align: 50px 0px 50px ;
+
+
+}
+.navlinks{
+    
+    text-align: right;
+    
+}
+.navlinks ul li{
+    list-style: none;
+    position: relative;
+    display: inline-block;
+    padding: 10px 15px;
+    
+}
+.navlinks ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+ .navlinks ul li ::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: red;
+    transition: 0.5s;
+    display: block;
+    margin: auto;
+
+}
+.navlinks ul li :hover::after{
+    width: 100%;
+    text-shadow: 3px 5px;
+
+} 
+.textbox{
+    width: 90%;
+    position: absolute;
+    text-align: center;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+.textbox h1{
+    font-size: 50px;
+}
+.textbox p{
+    margin: 10px 0px 40px;
+    font-size: 18px;
+}
+.contact{
+    width: 80%;
+    margin: auto;
+   padding-top: 10%;
+   padding-bottom: 10%;
+    text-align: center;
+  
+}
+.contact h1{
+    font-size: 40px;
+}
+.contact p{
+    margin: 10px 0 40px;
+    font-size: 18px;
+}
+
+
+/* About page css*/
+ .headerabout{
+    background: rgb(245, 222, 222);
+    background-position: center;
+    background-size: cover;
+    height: 35vh;
+    width: 100%;   
+}
+.headerabout h2{
+    text-align: center;
+    font-size: 50px;
+}
+
+.aboutus{
+    
+    padding-top: 10%;
+    padding-bottom: 10%;
+}
+.aboutcol{
+flex-basis: 40%;
+padding: 30px 10px;
+text-align: center;
+}
+
+.aboutcol h1{
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+    font-family: 'Times New Roman', Times, serif;
+}
+.aboutcol p{
+    margin: 10px 0px ;
+    text-align: center;
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+
+}
+.aboutcol a{
+    text-align: center;
+}
+
+
+/* Contact css page*/
+.contactus{
+    width: 80%;
+    margin: auto;
+}
+.contactus h2{
+    align-items: center;
+}
+
+.contactcol {
+    margin-top: 20px;
+    flex-basis: 48%;
+    margin-bottom: 30px;
+}
+.contactcol div{
+    display: flex;
+    /* align-items: center; */
+    margin-bottom: 40px;
+}
+
+.contactcol div img{
+    font-size: 20px;
+    width: 30px;
+    height: 30px;
+}
+    .contactcol div h4{
+        font-size: 20px;
+        margin-bottom: 5px;
+        color: f555;
+        font-weight: 400;
+    }
+
+.contactcol input,.contactcol textarea{
+   
+    width: 50%;
+    padding: 15px;
+    margin-bottom: 17px;
+   border: 2px solid black;
+   box-sizing: border-box;
+
+}
