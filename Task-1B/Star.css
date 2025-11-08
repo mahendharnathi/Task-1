@@ -1,6 +1,6 @@
 
  .star{
-    margin: 5px auto;
+    margin:200px auto;
     width: 200px;
     aspect-ratio: 1;
     background: gold;
@@ -14,7 +14,7 @@
         20% 90%,
         30% 60%,
         0% 30%,
-        40% 30%  
+        40% 30% 
 
 
     );
