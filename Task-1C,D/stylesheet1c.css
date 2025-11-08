@@ -131,7 +131,7 @@ body {
 
 .card {
   flex: 1 1 100%;
-  max-width: 300px;
+  max-width: 450px;
   background-color: silver;
   border-radius: 4px;
   padding: 24px; 
